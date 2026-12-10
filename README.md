@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**JenifferPztt/JenifferPztt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Jeniffer Gomes! 👋
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building my journey in technology, focusing on software development and programming.
+
+### 🚀 Currently learning
+- Programming Logic
+- Python
+- SQL
+- Database Fundamentals
+
+### 🎯 Goals
+- Develop practical programming projects
+- Improve my technical skills
+- Build solutions to real-world problems
+- Grow as a Software Developer
+
+### 🛠️ Technologies
+Python | SQL | Git | GitHub
+
+### 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/jeniffer-da-silva-gomes-84354b165
+
+---
+
+⭐ Always learning, building and evolving!
